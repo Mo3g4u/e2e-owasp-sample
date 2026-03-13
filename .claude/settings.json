@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npx playwright:*)",
+      "Bash(npm run:*)",
+      "Bash(docker compose:*)",
+      "Bash(curl -s http://localhost:8000/api/todos)",
+      "Bash(curl -s -X POST http://localhost:8000/api/todos -H 'Content-Type: application/json' -d '{\"\"title\"\":\"\"テスト\"\"}')",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(docker pull:*)",
+      "Bash(docker run:*)",
+      "Bash(curl -s http://localhost:8080/JSON/core/view/version/)"
+    ]
+  }
+}
